@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-11-29",
+    "stories": [
+      {
+        "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/"
+      },
+      {
+        "title": "College Board confirms data breach after unauthorized password changes",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
+      },
+      {
+        "title": "New Boston Scientific data breach exposes personal, medical info",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/"
+      }
+    ]
+  },
+  {
     "date": "2026-11-28",
     "stories": [
       {
