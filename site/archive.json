@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-11-30",
+    "stories": [
+      {
+        "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/"
+      },
+      {
+        "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+        "source": "The Hacker News",
+        "link": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html"
+      },
+      {
+        "title": "easyDNS data breach exposes customer personal info, AWS keys",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/"
+      }
+    ]
+  },
+  {
     "date": "2026-11-29",
     "stories": [
       {
