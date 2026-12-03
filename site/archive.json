@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-03",
+    "stories": [
+      {
+        "title": "WAGO OS Linux",
+        "source": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01"
+      },
+      {
+        "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+        "source": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
+      },
+      {
+        "title": "Nextgen Healthcare Mirth Connect",
+        "source": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01"
+      }
+    ]
+  },
+  {
     "date": "2026-12-02",
     "stories": [
       {
