@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-04",
+    "stories": [
+      {
+        "title": "Patches Take Weeks, Here's What to Do Until Then",
+        "source": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html"
+      },
+      {
+        "title": "Hackers now exploiting critical Veeam flaws patched in August",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/"
+      },
+      {
+        "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+        "source": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
+      }
+    ]
+  },
+  {
     "date": "2026-12-03",
     "stories": [
       {
