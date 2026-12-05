@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-05",
+    "stories": [
+      {
+        "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+        "source": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+      },
+      {
+        "title": "Hackers now exploiting critical Veeam flaws patched in August",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/"
+      },
+      {
+        "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-04",
     "stories": [
       {
