@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-06",
+    "stories": [
+      {
+        "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
+      },
+      {
+        "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+        "source": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
+      },
+      {
+        "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+        "source": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+      }
+    ]
+  },
+  {
     "date": "2026-12-05",
     "stories": [
       {
