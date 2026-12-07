@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-07",
+    "stories": [
+      {
+        "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
+        "source": "Dark Reading",
+        "link": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day"
+      },
+      {
+        "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+        "source": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html"
+      },
+      {
+        "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-06",
     "stories": [
       {
