@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-09",
+    "stories": [
+      {
+        "title": "CISA Malcolm",
+        "source": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02"
+      },
+      {
+        "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
+      },
+      {
+        "title": "Siemens Mendix OIDC Provider",
+        "source": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08"
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "stories": [
       {
