@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-13",
+    "stories": [
+      {
+        "title": "EVE Online data breach exposes players' real-world identities",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"
+      },
+      {
+        "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+        "source": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
+      },
+      {
+        "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+        "source": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
+      }
+    ]
+  },
+  {
     "date": "2026-12-12",
     "stories": [
       {
