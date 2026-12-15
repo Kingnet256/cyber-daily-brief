@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-15",
+    "stories": [
+      {
+        "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+        "source": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
+      },
+      {
+        "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+        "source": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html"
+      },
+      {
+        "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-13",
     "stories": [
       {
