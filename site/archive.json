@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-17",
+    "stories": [
+      {
+        "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+        "source": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
+      },
+      {
+        "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+      },
+      {
+        "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+        "source": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "stories": [
       {
