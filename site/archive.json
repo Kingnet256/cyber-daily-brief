@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-18",
+    "stories": [
+      {
+        "title": "DPS Telecom NetGuardian832-G5",
+        "source": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
+      },
+      {
+        "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+        "source": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
+      },
+      {
+        "title": "Tenda Technology Co. HG15",
+        "source": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07"
+      }
+    ]
+  },
+  {
     "date": "2026-12-17",
     "stories": [
       {
