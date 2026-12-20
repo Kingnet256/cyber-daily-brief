@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-20",
+    "stories": [
+      {
+        "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+        "source": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+      },
+      {
+        "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+        "source": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
+      },
+      {
+        "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "stories": [
       {
