@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-21",
+    "stories": [
+      {
+        "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
+      },
+      {
+        "title": "Nestl\u00e9 data breach exposed information of 1 million accounts",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/"
+      },
+      {
+        "title": "European railway operator Eurostar discloses data breach",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "stories": [
       {
