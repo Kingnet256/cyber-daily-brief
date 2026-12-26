@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-26",
+    "stories": [
+      {
+        "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+        "source": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+      },
+      {
+        "title": "Singapore healthcare data breach impacts 1.1 million people",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
+      },
+      {
+        "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "stories": [
       {
