@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-28",
+    "stories": [
+      {
+        "title": "Vodafone data breach exposes banking details of some UK customers",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
+      },
+      {
+        "title": "Rogers warns of data breach impacting internet and TV customers",
+        "source": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
+      },
+      {
+        "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+        "source": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
+      }
+    ]
+  },
+  {
     "date": "2026-12-27",
     "stories": [
       {
