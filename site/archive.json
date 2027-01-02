@@ -1,5 +1,25 @@
 [
   {
+    "date": "2027-01-02",
+    "stories": [
+      {
+        "title": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+        "source": "The Hacker News",
+        "link": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html"
+      },
+      {
+        "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+        "source": "The Hacker News",
+        "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html"
+      },
+      {
+        "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+        "source": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
+      }
+    ]
+  },
+  {
     "date": "2027-01-01",
     "stories": [
       {
